@@ -1,0 +1,1 @@
+Step 3 : Configure the plugin
