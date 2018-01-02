@@ -1,4 +1,6 @@
 # Step 1 : Create a trello account
+Go to [https://trello.com/signup](https://trello.com/signup)
+See also [https://www.youtube.com/watch?v=MCIlWSduljw](https://www.youtube.com/watch?v=MCIlWSduljw) for detailed instructions
 
 # Step 2 : Create a trello recruiting board
 
