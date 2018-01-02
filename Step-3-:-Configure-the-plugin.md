@@ -10,4 +10,4 @@
 3. load the unpacked extension
 ![](https://i.stack.imgur.com/vJexl.png)
 4. Browse to the extension folder and select the folder
-
+![](https://storage.gra3.cloud.ovh.net/v1/AUTH_8fd430a3849e412080fa33d2ab6b00ee/github-guides/Capture%20d%E2%80%99e%CC%81cran%202018-01-02%20a%CC%80%2021.01.48.png)
