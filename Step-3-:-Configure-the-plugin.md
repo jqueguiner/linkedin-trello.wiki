@@ -11,7 +11,7 @@
 ![](https://storage.gra3.cloud.ovh.net/v1/AUTH_8fd430a3849e412080fa33d2ab6b00ee/github-guides/trello_board_id.png)
 
 # Step 5 : copy paste your trello Board ID in the appropriate option field
-![](https://storage.gra3.cloud.ovh.net/v1/AUTH_8fd430a3849e412080fa33d2ab6b00ee/github-guides/trello_board_id.png)
+![](https://storage.gra3.cloud.ovh.net/v1/AUTH_8fd430a3849e412080fa33d2ab6b00ee/github-guides/board_id_option.png)
 
 
 You are all set !
